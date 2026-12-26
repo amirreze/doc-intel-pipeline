@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "Distributor; Google; Google Inc; Whitesmoke Inc.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "Distributor"
+  },
+  "effective_date": {
+    "value": "1 August 2011",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "1 August 2011"
+  },
+  "term": {
+    "value": "\"Term\" means the earlier of: (a) the end of the two year period from the Effective Date to 31 July 2013; or (b) the last day of the calendar month  within which the Maximum Distribution Commitment is reached.; This Agreement shall commence on the Effective Date and, unless earlier terminated as set out in this Agreement, shall continue  for the Term.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "\"Term\" means the earlier of: (a) the end of the two year period from the Effective Date to 31 July 2013; or (b) the last day of the calendar month  within which the Maximum Distribution Commitment is reached."
+  },
+  "termination_for_convenience": {
+    "value": null,
+    "is_present": false,
+    "confidence": "low",
+    "page_number": null,
+    "source_quote": null
+  },
+  "governing_law": {
+    "value": "This Agreement is governed by English law and the parties submit to the exclusive jurisdiction of the English courts in  relation to any dispute (contractual or non-contractual) concerning this Agreement save that either party may apply to any court for an  injunction or other relief to protect its Intellectual Property Rights.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Agreement is governed by English law and the parties submit to the exclusive jurisdiction of the English courts in  relation to any dispute (contractual or non-contractual) concerning this Agreement save that either party may apply to any court for an  injunction or other relief to protect its Intellectual Property Rights."
+  }
+}

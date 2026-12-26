@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "Centrack International; the Customer; i-on; CENTRACK INTERNATIONAL, INC.; I-ON INTERACTIVE, INC.; i-on interactive",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "Centrack International"
+  },
+  "effective_date": {
+    "value": "The term of this Agreement for the Hosted Site shall commence upon April 1, 1999 and shall continue for a period of six (6) months, unless earlier terminated in accordance with provisions hereof.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "The term of this Agreement for the Hosted Site shall commence upon April 1, 1999 and shall continue for a period of six (6) months, unless earlier terminated in accordance with provisions hereof."
+  },
+  "term": {
+    "value": "The term of this Agreement for the Hosted Site shall commence upon April 1, 1999 and shall continue for a period of six (6) months, unless earlier terminated in accordance with provisions hereof.; This Agreement shall automatically be renewed for one (1) or more one (1) month periods unless either the Customer or i-on gives notice to the other party of its intention not to renew the; Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial or renewal term.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "The term of this Agreement for the Hosted Site shall commence upon April 1, 1999 and shall continue for a period of six (6) months, unless earlier terminated in accordance with provisions hereof."
+  },
+  "termination_for_convenience": {
+    "value": "Either party may terminate this Agreement without cause at any time effective upon thirty (30) days' written notice.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "Either party may terminate this Agreement without cause at any time effective upon thirty (30) days' written notice."
+  },
+  "governing_law": {
+    "value": "This Agreement was entered into in the State of Florida, and its validity, construction, interpretation, and legal effect shall be governed by the laws and judicial decisions of the State of Florida applicable to contracts entered into and performed entirely within the State of Florida.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Agreement was entered into in the State of Florida, and its validity, construction, interpretation, and legal effect shall be governed by the laws and judicial decisions of the State of Florida applicable to contracts entered into and performed entirely within the State of Florida."
+  }
+}

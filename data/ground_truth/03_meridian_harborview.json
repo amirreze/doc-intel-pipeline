@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "Meridian Clinical Systems, LLC; Harborview Care Network, Inc.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 1,
+    "source_quote": "This Professional Services Contract is between Meridian Clinical Systems, LLC (\"Meridian\") and Harborview Care Network, Inc. (\"Harborview\")."
+  },
+  "effective_date": {
+    "value": "2025-01-15",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 1,
+    "source_quote": "This Contract is effective as of January 15, 2025."
+  },
+  "term": {
+    "value": "One year, automatically renewing for successive one-year periods absent 90-day nonrenewal notice.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 2,
+    "source_quote": "The Contract will remain in force for an initial period of one (1) year from the Commencement Date and will renew automatically for successive one-year periods unless either party gives notice of nonrenewal at least ninety (90) days before the current period ends."
+  },
+  "termination_for_convenience": {
+    "value": "Either party may terminate without cause with 30 days' prior written notice.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 2,
+    "source_quote": "Either party may end this Contract without cause by providing thirty (30) days' prior written notice to the other party."
+  },
+  "governing_law": {
+    "value": null,
+    "is_present": false,
+    "confidence": "low",
+    "page_number": null,
+    "source_quote": null
+  }
+}

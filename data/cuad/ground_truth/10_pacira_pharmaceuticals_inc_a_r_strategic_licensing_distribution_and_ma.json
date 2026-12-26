@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "F/K/A SKYEPHARMA, INC.; PPI; EKR; PACIRA PHARMACEUTICALS, INC.; EKR THERAPEUTICS, INC.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "F/K/A SKYEPHARMA, INC."
+  },
+  "effective_date": {
+    "value": "August 10, 2007",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "August 10, 2007"
+  },
+  "term": {
+    "value": "This Agreement shall commence on the Effective Date and, subject to earlier termination in accordance with the provisions of Section 16, shall continue in force for a period being the longer of fifteen (15) years from first Commercial Launch of the Product in the Territory or until  the expiration of the last valid claim in the PPI Patents covering the Product in any country of the Territory (the \"Initial Term\").; Thereafter  the term of this Agreement shall automatically renew for consecutive periods of two (2) years each.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Agreement shall commence on the Effective Date and, subject to earlier termination in accordance with the provisions of Section 16, shall continue in force for a period being the longer of fifteen (15) years from first Commercial Launch of the Product in the Territory or until  the expiration of the last valid claim in the PPI Patents covering the Product in any country of the Territory (the \"Initial Term\")."
+  },
+  "termination_for_convenience": {
+    "value": "At any time after July 1, 2015, PPI shall have the right, exercisable upon sixty (60) days prior written notice to EKR, to terminate the Lease Term and repurchase the Transferred Equipment from EKR, subject to payment by PPI to EKR within five (5) days of such  notice of any principal paid by EKR under the Promissory Note, which if exercised shall result in the termination of the Step-in Right  set forth in Section 17.5.; At any time between the Agreement Date and July 1, 2015, EKR shall have the right, exercisable upon sixty (60) days prior written  notice to PPI, to terminate the Lease Term and sell the Transferred Equipment back to PPI, subject to payment by PPI to EKR within  five (5) days of such notice of $[**] in cash, which if exercised shall result in (i) an offset against the unpaid balance of principal and  interest under the Promissory Note pursuant to Section 3.20(f) below; and (ii) the termination of the Step-in Right described in  Section 17.5.; EKR may terminate this Agreement for convenience at any time upon [**] ([**]) days prior, written notice to PPI.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "At any time after July 1, 2015, PPI shall have the right, exercisable upon sixty (60) days prior written notice to EKR, to terminate the Lease Term and repurchase the Transferred Equipment from EKR, subject to payment by PPI to EKR within five (5) days of such  notice of any principal paid by EKR under the Promissory Note, which if exercised shall result in the termination of the Step-in Right  set forth in Section 17.5."
+  },
+  "governing_law": {
+    "value": "This Agreement and the relationship between the Parties shall be governed by, and interpreted in accordance with New  York law without regard to provisions related to conflicts of laws, and, except as provided in Section 21.2 above, the Parties agree to submit  any dispute to the exclusive jurisdiction of the federal and state courts sitting in New York.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Agreement and the relationship between the Parties shall be governed by, and interpreted in accordance with New  York law without regard to provisions related to conflicts of laws, and, except as provided in Section 21.2 above, the Parties agree to submit  any dispute to the exclusive jurisdiction of the federal and state courts sitting in New York."
+  }
+}

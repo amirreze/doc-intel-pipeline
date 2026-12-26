@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "The seller:; The buyer/End-User: Shenzhen LOHAS Supply Chain Management Co., Ltd.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "The seller:"
+  },
+  "effective_date": {
+    "value": null,
+    "is_present": false,
+    "confidence": "low",
+    "page_number": null,
+    "source_quote": null
+  },
+  "term": {
+    "value": "The Contract is valid for 5 years, beginning from and ended on .",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "The Contract is valid for 5 years, beginning from and ended on ."
+  },
+  "termination_for_convenience": {
+    "value": null,
+    "is_present": false,
+    "confidence": "low",
+    "page_number": null,
+    "source_quote": null
+  },
+  "governing_law": {
+    "value": "It will be governed by the law of the People's Republic of China ,otherwise it is governed by United Nations Convention on Contract for the International Sale of Goods.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "It will be governed by the law of the People's Republic of China ,otherwise it is governed by United Nations Convention on Contract for the International Sale of Goods."
+  }
+}

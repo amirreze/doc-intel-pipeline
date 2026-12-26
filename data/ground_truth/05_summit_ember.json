@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "Summit Creative Studio LLC; Ember Foods Corporation",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 1,
+    "source_quote": "This Brand Strategy Services Agreement (Agreement) is between Summit Creative Studio LLC (Studio) and Ember Foods Corporation (Client)."
+  },
+  "effective_date": {
+    "value": "Date of the last signature",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 1,
+    "source_quote": "This Agreement becomes effective on the date of the last signature."
+  },
+  "term": {
+    "value": "Month-to-month until terminated; parties may agree to a fixed end date.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 2,
+    "source_quote": "Services begin on the effective date and continue on a month-to-month basis until ended under this section."
+  },
+  "termination_for_convenience": {
+    "value": "Either party may terminate without cause with 45 days' written notice.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 2,
+    "source_quote": "Either party may terminate this Agreement without cause by giving forty-five (45) days' written notice."
+  },
+  "governing_law": {
+    "value": "California",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 2,
+    "source_quote": "This Agreement and any dispute arising from it are governed by the laws of the State of California, without regard to conflict-of-law rules."
+  }
+}

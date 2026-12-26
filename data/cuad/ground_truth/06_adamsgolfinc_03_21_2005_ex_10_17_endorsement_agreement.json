@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "ADAMS GOLF; CONSULTANT; TOM WATSON; ADAMS GOLF, LTD.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "ADAMS GOLF"
+  },
+  "effective_date": {
+    "value": "The Term of this Agreement shall be for a period of [* ****] years and [*****] months commencing the 1st day of September 2004 and terminating the [*****] day of [*****].",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "The Term of this Agreement shall be for a period of [* ****] years and [*****] months commencing the 1st day of September 2004 and terminating the [*****] day of [*****]."
+  },
+  "term": {
+    "value": "The Term of this Agreement shall be for a period of [* ****] years and [*****] months commencing the 1st day of September 2004 and terminating the [*****] day of [*****].",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "The Term of this Agreement shall be for a period of [* ****] years and [*****] months commencing the 1st day of September 2004 and terminating the [*****] day of [*****]."
+  },
+  "termination_for_convenience": {
+    "value": null,
+    "is_present": false,
+    "confidence": "low",
+    "page_number": null,
+    "source_quote": null
+  },
+  "governing_law": {
+    "value": "This Agreement shall be governed and construed according to the laws of the State of Kansas.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Agreement shall be governed and construed according to the laws of the State of Kansas."
+  }
+}

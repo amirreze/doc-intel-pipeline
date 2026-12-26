@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "Cedar Peak Software, Inc.; Lumen Retail Group LLC",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 1,
+    "source_quote": "These Software Subscription Terms (Terms) are entered into by Cedar Peak Software, Inc. (Provider) and Lumen Retail Group LLC (Subscriber)."
+  },
+  "effective_date": {
+    "value": "2024-09-15",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 1,
+    "source_quote": "These Terms take effect on September 15, 2024."
+  },
+  "term": {
+    "value": "Through August 31, 2026; renewable for one-year periods.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 2,
+    "source_quote": "The subscription starts on the Start Date and continues through August 31, 2026 (the Initial Period)."
+  },
+  "termination_for_convenience": {
+    "value": null,
+    "is_present": false,
+    "confidence": "low",
+    "page_number": null,
+    "source_quote": null
+  },
+  "governing_law": {
+    "value": null,
+    "is_present": false,
+    "confidence": "low",
+    "page_number": null,
+    "source_quote": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "Gianluca Rotino; Kiromic, Inc; Consultant; Company",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "Gianluca Rotino"
+  },
+  "effective_date": {
+    "value": "This letter agreement will be effective as of July 1, 2018.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This letter agreement will be effective as of July 1, 2018."
+  },
+  "term": {
+    "value": "This Agreement will commence on the Effective Date and will continue until termination as provided below.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Agreement will commence on the Effective Date and will continue until termination as provided below."
+  },
+  "termination_for_convenience": {
+    "value": "Either Consultant or Company may terminate this Agreement upon prior written notice thereof to the other party.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "Either Consultant or Company may terminate this Agreement upon prior written notice thereof to the other party."
+  },
+  "governing_law": {
+    "value": "This Agreement shall be governed by the laws of the State of Texas, without reference to its conflicts of law principles.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Agreement shall be governed by the laws of the State of Texas, without reference to its conflicts of law principles."
+  }
+}

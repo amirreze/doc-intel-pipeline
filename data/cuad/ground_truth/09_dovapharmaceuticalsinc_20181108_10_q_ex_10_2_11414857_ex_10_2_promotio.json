@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "Valeant; Dova Pharmaceuticals, Inc.; Dova; Dova and Valeant are each referred to individually as a \"Party\" and together as the \"Parties\".; Valeant Pharmaceuticals North America LLC",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "Valeant"
+  },
+  "effective_date": {
+    "value": "\"Effective Date\" shall have the meaning set forth in the preamble to this Agreement.; September 26, 2018",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "\"Effective Date\" shall have the meaning set forth in the preamble to this Agreement."
+  },
+  "term": {
+    "value": "This Agreement shall become effective as of the Effective Date and, unless earlier terminated as provided in this ARTICLE 12, shall extend until the four (4) year anniversary of the Effective Date (the \"Term\").; Solely in the event that Dova has terminated this Agreement pursuant to Section 12.3.1 and notwithstanding anything else herein, in consideration of the promotion services performed by Valeant during the Term, with respect to the Tail Period, Dova shall make payments to Valeant in an amount equal to [***] of the amounts that would have been payable by Dova to Valeant with respect to such Tail Period pursuant to Section 6.1 had the Agreement not been so terminated.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Agreement shall become effective as of the Effective Date and, unless earlier terminated as provided in this ARTICLE 12, shall extend until the four (4) year anniversary of the Effective Date (the \"Term\")."
+  },
+  "termination_for_convenience": {
+    "value": "Either Party shall have the right to terminate this Agreement before the end of the Term for its convenience upon [***] written notice to the other Party (and any such termination shall become effective at the end of such [***]); [***].",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "Either Party shall have the right to terminate this Agreement before the end of the Term for its convenience upon [***] written notice to the other Party (and any such termination shall become effective at the end of such [***]); [***]."
+  },
+  "governing_law": {
+    "value": "This Agreement and any and all matters arising directly or indirectly herefrom shall be governed by and construed and enforced in accordance with the internal laws of the [***] applicable to agreements made and to be performed entirely in such state, including its statutes of limitation but without giving effect to the conflict of law principles thereof.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Agreement and any and all matters arising directly or indirectly herefrom shall be governed by and construed and enforced in accordance with the internal laws of the [***] applicable to agreements made and to be performed entirely in such state, including its statutes of limitation but without giving effect to the conflict of law principles thereof."
+  }
+}

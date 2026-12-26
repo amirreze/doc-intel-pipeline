@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "Nissin Kogyo Co., Ltd.; \"NBZ\" and together with Nissin and Nissin Holding, the \"Nissin Parties\"; Nissin; Nissin Kogyo Holdings; \"Nissin Holding\"); USA, Inc.; Veoneer US, Inc.; \"Veoneer US\" and together with Veoneer AB, the \"Veoneer Parties\"; Zhongshan Nissin Industry Co., Ltd.; Veoneer AB",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "Nissin Kogyo Co., Ltd."
+  },
+  "effective_date": {
+    "value": "This Amendment shall only become effective upon the VNBJ Closing with respect to Article 1.1 and the VNBZ Closing with respect to Article 1.2, and shall terminate without any force or effect in the event that the VNBJ SPA and the VNBZ SPA are terminated in accordance with the terms thereof.; October 30, 2019",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Amendment shall only become effective upon the VNBJ Closing with respect to Article 1.1 and the VNBZ Closing with respect to Article 1.2, and shall terminate without any force or effect in the event that the VNBJ SPA and the VNBZ SPA are terminated in accordance with the terms thereof."
+  },
+  "term": {
+    "value": "This Amendment shall only become effective upon the VNBJ Closing with respect to Article 1.1 and the VNBZ Closing with respect to Article 1.2, and shall terminate without any force or effect in the event that the VNBJ SPA and the VNBZ SPA are terminated in accordance with the terms thereof.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Amendment shall only become effective upon the VNBJ Closing with respect to Article 1.1 and the VNBZ Closing with respect to Article 1.2, and shall terminate without any force or effect in the event that the VNBJ SPA and the VNBZ SPA are terminated in accordance with the terms thereof."
+  },
+  "termination_for_convenience": {
+    "value": null,
+    "is_present": false,
+    "confidence": "low",
+    "page_number": null,
+    "source_quote": null
+  },
+  "governing_law": {
+    "value": "This Amendment shall be governed by and construed in accordance with the laws of Japan.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": null,
+    "source_quote": "This Amendment shall be governed by and construed in accordance with the laws of Japan."
+  }
+}

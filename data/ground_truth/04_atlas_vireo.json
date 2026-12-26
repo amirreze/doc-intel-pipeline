@@ -1,0 +1,37 @@
+{
+  "parties": {
+    "value": "Atlas Components Ltd.; Vireo Mobility, Inc.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 1,
+    "source_quote": "Supply and Purchase Agreement dated March 3, 2025, by Atlas Components Ltd. (Supplier) and Vireo Mobility, Inc. (Buyer)."
+  },
+  "effective_date": {
+    "value": "Date of the last signature",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 1,
+    "source_quote": "This Agreement is effective on the date of the last signature below."
+  },
+  "term": {
+    "value": "Three years, followed by successive one-year renewals absent 90-day non-renewal notice.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 2,
+    "source_quote": "The initial duration of this Agreement is three (3) years beginning on its effective date."
+  },
+  "termination_for_convenience": {
+    "value": "Buyer may terminate for convenience on 120 days' written notice.",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 2,
+    "source_quote": "Buyer may terminate this Agreement for convenience on one hundred twenty (120) days' written notice."
+  },
+  "governing_law": {
+    "value": "Province of Ontario and applicable federal laws of Canada",
+    "is_present": true,
+    "confidence": "high",
+    "page_number": 2,
+    "source_quote": "The laws of the Province of Ontario and the federal laws of Canada applicable therein govern this Agreement, excluding rules that would require another jurisdiction's laws."
+  }
+}
